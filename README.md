@@ -10,7 +10,10 @@ I build web apps with JavaScript, React and Node.js, and mobile apps with Flutte
 | --- | --- | --- | --- |
 | **RESCUEN** | Personal-safety Android app: one-touch SOS, live location sharing, 1 km alert radius for nearby users. 10+ installs on Google Play. | Flutter, Firebase | [Google Play](https://play.google.com/store/apps/details?id=com.officialrescuen.app) |
 | **SnapRead** | Paste a URL, get a short AI summary. Includes SSRF protection, rate limiting, tests and CI. | React, TypeScript, Express, Gemini API | [Live](https://snapread01.netlify.app) · [Code](https://github.com/durgadas-karmakar07/SnapRead) |
+| **ScanServe** | QR ordering web app for small cafés: scan a QR, order from phone, live kitchen updates, pay via UPI or cash, in progress. | React, Express, MongoDB, Socket.io | [Live](https://scanserve-cafe.netlify.app) · [Code](https://github.com/durgadas-karmakar07/ScanServe) |
 | **8SpeedyService** | On-demand mechanic app (customer + mechanic apps), in progress. | Flutter, Supabase, Razorpay | [Code](https://github.com/durgadas-karmakar07/8SpeedyService) |
+| **OmniChat** | Bring-your-own-key AI workspace: chat across OpenAI, Gemini, Claude and Groq, query PDFs, and track token costs, in progress. | Next.js, TypeScript, FastAPI, PostgreSQL, Firebase | [Code](https://github.com/durgadas-karmakar07/OmniChat) |
+| **AnatomyOverview** | Interactive 3D atlas of the human body: explore systems layer by layer with sourced Basic and MBBS explanations, in progress. | React, Three.js, Tailwind CSS, Vite | [Code](https://github.com/durgadas-karmakar07/AnatomyOverview) |
 | **Online Examination System** | Frontend-only exam portal prototype, my first web project. | HTML, CSS, JavaScript | [Live](https://online-examination-system-dk.netlify.app/) · [Code](https://github.com/durgadas-karmakar07/Online-Examination-System) |
 
 <!-- PROJECTS:END -->
