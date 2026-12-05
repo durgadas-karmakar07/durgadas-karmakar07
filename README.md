@@ -4,6 +4,7 @@ Final-year B.Tech IT student (2027) at Bengal College of Engineering & Technolog
 I build web apps with JavaScript, React and Node.js, and mobile apps with Flutter and Firebase.
 
 ## Projects
+<!-- PROJECTS:START -->
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
@@ -12,6 +13,7 @@ I build web apps with JavaScript, React and Node.js, and mobile apps with Flutte
 | **8SpeedyService** | On-demand mechanic app (customer + mechanic apps), in progress. | Flutter, Supabase, Razorpay | [Code](https://github.com/durgadas-karmakar07/8SpeedyService) |
 | **Online Examination System** | Frontend-only exam portal prototype, my first web project. | HTML, CSS, JavaScript | [Live](https://online-examination-system-dk.netlify.app/) · [Code](https://github.com/durgadas-karmakar07/Online-Examination-System) |
 
+<!-- PROJECTS:END -->
 ## Tech I have used in my projects
 
 JavaScript · TypeScript · React · Node.js · Express · MongoDB · Flutter · Dart · Firebase · Supabase (PostgreSQL) · Git · GitHub Actions · Netlify
