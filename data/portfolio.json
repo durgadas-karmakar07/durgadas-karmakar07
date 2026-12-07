@@ -1,0 +1,668 @@
+{
+  "hero": {
+    "role": "Full-stack and Flutter developer",
+    "lead": "I build web and mobile apps for everyday problems close to home: an SOS app for personal safety, QR ordering for small cafés, and on-demand help for roadside breakdowns.",
+    "status": "Final-year B.Tech IT student, open to internships and 2027 graduate roles",
+    "resume": "assets/Durga_Das_Karmakar_Resume.pdf"
+  },
+  "projects": [
+    {
+      "name": "RESCUEN",
+      "status": {
+        "kind": "live",
+        "label": "Live on Google Play"
+      },
+      "tagline": "Personal safety app, built with a team",
+      "summary": "One touch, or three presses of the volume key even when the phone is locked, raises an SOS. A siren starts, the live location goes to emergency contacts, and RESCUEN users within 1 km are alerted.",
+      "points": [
+        "I built the Firebase backend (sign-in, real-time data and storage) and the app's Flutter screens.",
+        "Rated 4.8 out of 5 from 5 reviews on Google Play."
+      ],
+      "stack": "Flutter, Dart, Firebase, GPS",
+      "links": [
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.officialrescuen.app"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/durgadas-karmakar07/RESCUEN"
+        }
+      ],
+      "glyph": "<circle cx=\"24\" cy=\"24\" r=\"2.5\"/><circle cx=\"24\" cy=\"24\" r=\"10\"/><circle cx=\"24\" cy=\"24\" r=\"19\" stroke-dasharray=\"2.5 4\"/><path d=\"M24 24 37.5 10.5\"/>"
+    },
+    {
+      "name": "ScanServe",
+      "status": {
+        "kind": "live",
+        "label": "Live, first version done"
+      },
+      "tagline": "QR ordering for small cafés",
+      "summary": "Customers scan a QR code, order from their own phone with no app or login, and pay after eating by UPI or cash. The kitchen sees each order live and taps Ready once; the owner sees who has not paid.",
+      "points": [
+        "Live kitchen screen and order status with Socket.io, while REST handles every change.",
+        "Prices checked on the server, zod validation, bcrypt and JWT auth, rate limiting and a strict Content Security Policy.",
+        "Built for a real café in Durgapur."
+      ],
+      "stack": "React 19, Express 5, MongoDB, Socket.io, Tailwind CSS",
+      "links": [
+        {
+          "label": "Live demo",
+          "url": "https://scanserve-cafe.netlify.app"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/durgadas-karmakar07/ScanServe"
+        }
+      ],
+      "glyph": "<rect x=\"7\" y=\"7\" width=\"13\" height=\"13\" rx=\"2\"/><rect x=\"28\" y=\"7\" width=\"13\" height=\"13\" rx=\"2\"/><rect x=\"7\" y=\"28\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M11.5 11.5h4v4h-4zM32.5 11.5h4v4h-4zM11.5 32.5h4v4h-4zM28 28h4v4M36 28h5M28 36v5h5M37 35v6h4M41 32v1\"/>"
+    },
+    {
+      "name": "SnapRead",
+      "status": {
+        "kind": "live",
+        "label": "Live"
+      },
+      "tagline": "AI webpage summariser",
+      "summary": "Paste any public link. The server keeps only the text a reader would see, and Google Gemini returns a headline, a short summary, key takeaways and the reading time.",
+      "points": [
+        "Protection against server-side request forgery, per-IP rate limiting and an offline fallback summariser.",
+        "Unit and Playwright end-to-end tests running in GitHub Actions.",
+        "Built for an Indus Net Technologies (INT.) assignment."
+      ],
+      "stack": "React, TypeScript, Express, Gemini API, Playwright",
+      "links": [
+        {
+          "label": "Live demo",
+          "url": "https://snapread01.netlify.app"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/durgadas-karmakar07/SnapRead"
+        }
+      ],
+      "glyph": "<path d=\"M8 9h22M8 15h26M8 21h18M8 27h24\"/><path d=\"M8 36h13M8 41h9\"/><path d=\"m33 33 5 4-5 4\"/><path d=\"M38 9.5 40 6l2 3.5L45.5 11 42 13l-2 3.5L38 13l-3.5-2z\"/>"
+    },
+    {
+      "name": "8SpeedyService",
+      "status": {
+        "kind": "progress",
+        "label": "Preparing for launch"
+      },
+      "tagline": "On-demand roadside mechanics",
+      "summary": "Like ride-hailing, but for vehicle repairs in Durgapur: drop a pin, describe the problem, and the first verified mechanic nearby to accept is tracked live on a map.",
+      "points": [
+        "Customer and mechanic apps on one Supabase backend with Postgres, PostGIS, row-level security and Edge Functions.",
+        "Razorpay UPI payments verified on the server, with automatic refunds.",
+        "An assistant that suggests likely causes and typical repair costs in English, Hindi or Bengali."
+      ],
+      "stack": "Flutter, Supabase, PostGIS, Razorpay",
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/durgadas-karmakar07/8SpeedyService"
+        }
+      ],
+      "glyph": "<path d=\"M7 40c9 0 7-13 16-13s7-12 16-12\"/><circle cx=\"7\" cy=\"40\" r=\"3\"/><path d=\"M39 4a6 6 0 0 1 6 6c0 4.5-6 10-6 10s-6-5.5-6-10a6 6 0 0 1 6-6z\"/><circle cx=\"39\" cy=\"10\" r=\"2\"/>"
+    },
+    {
+      "name": "AURA Lifestyle Store",
+      "status": {
+        "kind": "code",
+        "label": "Source code"
+      },
+      "tagline": "E-commerce platform for a single store",
+      "summary": "A shopping storefront and an admin panel for products, inventory, orders, returns and coupons, designed for one store owner.",
+      "points": [
+        "An order state machine and an inventory audit log on the backend.",
+        "Razorpay-ready checkout with payments verified on the server.",
+        "Admin analytics, CSV reports and 17 integration tests with Vitest."
+      ],
+      "stack": "React, TypeScript, Tailwind CSS, Express, MongoDB",
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/durgadas-karmakar07/E-Commerce-Website"
+        }
+      ],
+      "glyph": "<path d=\"M11 17h26l-2.5 24h-21z\"/><path d=\"M18 17v-3a6 6 0 0 1 12 0v3\"/><path d=\"M18 24a6 6 0 0 0 12 0\"/>"
+    },
+    {
+      "name": "Online Examination System",
+      "status": {
+        "kind": "code",
+        "label": "Prototype"
+      },
+      "tagline": "Exam portal in the browser, my first web project",
+      "summary": "Admins write multiple-choice papers and publish grade cards; students sign in with their roll number, take a timed test and see their result straight away.",
+      "points": [
+        "Countdown timer, automatic marking and printable grade cards with letter grades and SGPA.",
+        "One-time passwords by email through EmailJS; data stays in the browser, as there is no backend yet."
+      ],
+      "stack": "HTML, CSS, JavaScript, EmailJS",
+      "links": [
+        {
+          "label": "Live demo",
+          "url": "https://online-examination-system-dk.netlify.app/"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/durgadas-karmakar07/Online-Examination-System"
+        }
+      ],
+      "glyph": "<rect x=\"9\" y=\"6\" width=\"30\" height=\"37\" rx=\"3\"/><path d=\"m15 17 3 3 5-5M15 30l3 3 5-5M27 18h6M27 31h6\"/>"
+    }
+  ],
+  "experience": [
+    {
+      "dates": "Oct 2025 to Mar 2026",
+      "role": "App developer, Firebase backend and UI",
+      "org": "RESCUEN, a team project published on Google Play by APURBA INFOTECH",
+      "points": [
+        "Set up Firebase for sign-in, real-time data sync and storage.",
+        "Designed how users, emergency contacts, alerts and live locations are stored and synced in real time, where every second matters.",
+        "Built the app's screens in Flutter and shipped with the team to a public release."
+      ]
+    },
+    {
+      "dates": "Aug 2025 to Oct 2025",
+      "role": "Artificial intelligence intern",
+      "org": "EDU TANTR, remote",
+      "points": [
+        "Completed a three-month AI internship and certification programme covering Python, machine learning and computer vision.",
+        "Worked on AI model integration and data-handling tasks.",
+        "Received an internship certificate, a course-completion certificate and a letter of recommendation."
+      ]
+    }
+  ],
+  "about": {
+    "paragraphs": [
+      "I'm a final-year B.Tech Information Technology student at Bengal College of Engineering and Technology in Durgapur, and I live in Raghunathpur, West Bengal.",
+      "Most of what I build starts with a problem I have seen around me: feeling unsafe on the way home, cafés that run on memory and a notebook, or a scooter that breaks down far from a mechanic. I work on React and Node.js for the web, and Flutter with Firebase or Supabase for mobile.",
+      "I care about the parts users never see: input validation, rate limiting, tests and clear documentation. Right now I'm practising data structures and algorithms in C++ and studying the OWASP Top 10."
+    ],
+    "education": [
+      {
+        "years": "2023 to 2027",
+        "title": "B.Tech in Information Technology",
+        "place": "Bengal College of Engineering and Technology, Durgapur"
+      },
+      {
+        "years": "2023",
+        "title": "Higher Secondary, Science",
+        "place": "Raghunathpur High School, Raghunathpur"
+      }
+    ],
+    "languages": ""
+  },
+  "skills": [
+    {
+      "title": "Web",
+      "items": [
+        {
+          "name": "JavaScript",
+          "where": "Every web project"
+        },
+        {
+          "name": "React",
+          "where": "ScanServe, SnapRead"
+        },
+        {
+          "name": "Node.js and Express",
+          "where": "ScanServe, SnapRead"
+        },
+        {
+          "name": "MongoDB and Mongoose",
+          "where": "ScanServe, AURA"
+        },
+        {
+          "name": "REST APIs and JWT",
+          "where": "ScanServe, AURA"
+        },
+        {
+          "name": "Socket.io",
+          "where": "ScanServe"
+        },
+        {
+          "name": "TypeScript",
+          "where": "SnapRead, at a basic level"
+        },
+        {
+          "name": "HTML and CSS",
+          "where": "This site"
+        }
+      ]
+    },
+    {
+      "title": "Mobile and cloud",
+      "items": [
+        {
+          "name": "Flutter and Dart",
+          "where": "RESCUEN, 8SpeedyService"
+        },
+        {
+          "name": "Firebase",
+          "where": "RESCUEN"
+        },
+        {
+          "name": "Supabase and PostgreSQL",
+          "where": "8SpeedyService"
+        },
+        {
+          "name": "Razorpay",
+          "where": "8SpeedyService"
+        },
+        {
+          "name": "Gemini API",
+          "where": "SnapRead"
+        },
+        {
+          "name": "Google Play Console",
+          "where": "App publishing"
+        }
+      ]
+    },
+    {
+      "title": "Computer science",
+      "items": [
+        {
+          "name": "Data structures and algorithms",
+          "where": "Daily practice in C++"
+        },
+        {
+          "name": "Python",
+          "where": "AI internship"
+        },
+        {
+          "name": "DBMS and SQL",
+          "where": "Coursework and a 34-hour course"
+        },
+        {
+          "name": "Object-oriented programming",
+          "where": "Coursework"
+        },
+        {
+          "name": "Machine learning basics",
+          "where": "EDU TANTR and Cursa"
+        }
+      ]
+    },
+    {
+      "title": "Tools and practice",
+      "items": [
+        {
+          "name": "Git and GitHub Actions",
+          "where": "Version control and CI"
+        },
+        {
+          "name": "Netlify and Render",
+          "where": "Deployment"
+        },
+        {
+          "name": "Playwright and Vitest",
+          "where": "Testing"
+        },
+        {
+          "name": "Postman",
+          "where": "API testing"
+        },
+        {
+          "name": "Web security",
+          "where": "Learning the OWASP Top 10"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Oracle Data Center Operations Certified Foundations Associate",
+      "issuer": "Oracle University",
+      "date": "September 2, 2026",
+      "id": "331303761ODCOFA",
+      "image": "assets/certificates/oracle-data-center-foundations.jpg",
+      "verify": "",
+      "note": "Oracle Certified Foundations Associate, recognised by Oracle Corporation."
+    },
+    {
+      "name": "OCI 2025 Certified Generative AI Professional",
+      "issuer": "Oracle University",
+      "date": "",
+      "id": "",
+      "image": "",
+      "verify": "",
+      "note": "Certificate available on request."
+    },
+    {
+      "name": "Artificial Intelligence Internship",
+      "issuer": "EDU TANTR",
+      "date": "August 2025 to October 2025",
+      "id": "",
+      "image": "assets/certificates/edutantr-ai-internship.jpg",
+      "verify": "",
+      "note": "Verify it by scanning the QR code on the certificate."
+    },
+    {
+      "name": "Artificial Intelligence Course Completion",
+      "issuer": "EDU TANTR",
+      "date": "2025",
+      "id": "",
+      "image": "assets/certificates/edutantr-ai-course-completion.jpg",
+      "verify": "",
+      "note": "Verify it by scanning the QR code on the certificate."
+    },
+    {
+      "name": "Database Systems: SQL, Indexing, Query Optimization, Transactions and Distributed Databases",
+      "issuer": "Cursa",
+      "date": "May 23, 2026",
+      "id": "784d08cc8b4a40350fd23d00348e8152",
+      "image": "assets/certificates/cursa-database-systems.jpg",
+      "verify": "https://cursa.app/pt/my-certificate",
+      "note": "33 hours and 53 minutes of coursework."
+    },
+    {
+      "name": "Machine Learning Tutorial",
+      "issuer": "Cursa",
+      "date": "May 23, 2026",
+      "id": "c4876bf28fcbf160e6aa313b756b4550",
+      "image": "assets/certificates/cursa-machine-learning.jpg",
+      "verify": "https://cursa.app/pt/my-certificate",
+      "note": "10 hours and 20 minutes of coursework."
+    },
+    {
+      "name": "Full Stack Web Development",
+      "issuer": "Cursa",
+      "date": "May 23, 2026",
+      "id": "223bc075981ba2a25e147d1d4dd262bc",
+      "image": "assets/certificates/cursa-full-stack-web-development.jpg",
+      "verify": "https://cursa.app/pt/my-certificate",
+      "note": "A short introductory course of about one hour."
+    }
+  ],
+  "contact": {
+    "intro": "I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. I usually reply within two days.",
+    "email": "durgadask96@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/durgadas-karmakar-60ab70429"
+  },
+  "places": [
+    {
+      "id": "mount-fuji",
+      "name": "Mount Fuji",
+      "region": "Yamanashi and Shizuoka, Japan",
+      "slogan": "Japan's tallest daydream.",
+      "src": "assets/places/mount-fuji-day",
+      "credit": "Romain Guy",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg"
+    },
+    {
+      "id": "oeschinen-lake",
+      "name": "Oeschinen Lake",
+      "region": "Kandersteg, Bernese Oberland, Switzerland",
+      "slogan": "Turquoise, turned all the way up.",
+      "src": "assets/places/oeschinen-lake-day",
+      "credit": "Martin Thurnherr",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oeschinensee_0437.jpg"
+    },
+    {
+      "id": "sydney-opera-house",
+      "name": "Sydney Opera House and Harbour Bridge",
+      "region": "Sydney, New South Wales, Australia",
+      "slogan": "Sails up, harbour lights on.",
+      "src": "assets/places/sydney-opera-house-day",
+      "credit": "Christian Mehlführer",
+      "license": "CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:MC_Sydney_Opera_House.jpg"
+    },
+    {
+      "id": "westminster",
+      "name": "Palace of Westminster and Big Ben",
+      "region": "London, United Kingdom",
+      "slogan": "Keeping London on time since 1859.",
+      "src": "assets/places/westminster-day",
+      "credit": "Bjørn Erik Pedersen",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Big_Ben_at_sunrise,_2016.jpg"
+    },
+    {
+      "id": "venice",
+      "name": "Grand Canal and Santa Maria della Salute",
+      "region": "Venice, Italy",
+      "slogan": "No traffic jams, just gondolas.",
+      "src": "assets/places/venice-day",
+      "credit": "Paul Colin Hennig",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Grand_Canal_looking_toward_Santa_Maria_della_Salute,_Venice_(2023).jpg"
+    },
+    {
+      "id": "meili-snow-mountain",
+      "name": "Meili Snow Mountain",
+      "region": "Deqin County, Yunnan, China",
+      "slogan": "The mountain that keeps its head in the clouds.",
+      "src": "assets/places/meili-snow-mountain-day",
+      "credit": "瑞丽江的河水",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%E5%B3%B0_-_2025-05-10_IMG_3511.jpg"
+    },
+    {
+      "id": "santa-maddalena",
+      "name": "Santa Maddalena",
+      "region": "Val di Funes, South Tyrol, Italy",
+      "slogan": "Small chapel, giant neighbours.",
+      "src": "assets/places/santa-maddalena-day",
+      "credit": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Villn%C3%B6%C3%9F_Johanniskapelle_mit_Geisler.jpg"
+    },
+    {
+      "id": "panchachuli",
+      "name": "Panchachuli Peaks",
+      "region": "Pithoragarh, Uttarakhand, India",
+      "slogan": "Enjoying the peaceful vibes of Panchachuli peaks.",
+      "src": "assets/places/panchachuli-day",
+      "credit": "त्रिलोक सिंह राणा",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Panchachuli_from_khalia_tanti_Trilok2.jpg"
+    },
+    {
+      "id": "valley-of-flowers",
+      "name": "Valley of Flowers",
+      "region": "Chamoli, Uttarakhand, India",
+      "slogan": "Nature's own garden, no gardener needed.",
+      "src": "assets/places/valley-of-flowers-day",
+      "credit": "Rohit Sharma, edited by UnpetitproleX",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Valley_of_flowers_national_park,_Uttarakhand,_India_03_(edit).jpg"
+    },
+    {
+      "id": "pangong-tso",
+      "name": "Pangong Tso",
+      "region": "Leh, Ladakh, India",
+      "slogan": "Blue so deep, even the sky gets jealous.",
+      "src": "assets/places/pangong-tso-day",
+      "credit": "Stanzin1945",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pangong_Tso_in_eastern_Ladakh(Changthang).jpg"
+    },
+    {
+      "id": "spiti-valley",
+      "name": "Spiti Valley and Key Monastery",
+      "region": "Lahaul and Spiti, Himachal Pradesh, India",
+      "slogan": "Where silence has its own monastery.",
+      "src": "assets/places/spiti-valley-day",
+      "credit": "Prasad Gaude",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Key_Monastery_-_Spiti_-Himachal_Pradesh_MG_6796.jpg"
+    },
+    {
+      "id": "gurudongmar-lake",
+      "name": "Gurudongmar Lake",
+      "region": "North Sikkim, India",
+      "slogan": "Calm, cold and close to the clouds.",
+      "src": "assets/places/gurudongmar-lake-day",
+      "credit": "Yoghya, edited by UnpetitproleX",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gurudongmar_Lake_Sikkim,_India_(edit).jpg"
+    },
+    {
+      "id": "sandakphu",
+      "name": "Sandakphu",
+      "region": "Darjeeling, West Bengal, India",
+      "slogan": "Four giants, one sunrise.",
+      "src": "assets/places/sandakphu-day",
+      "credit": "Rajat63ghosh",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_VIEW_OF_MT.KANCHANJUNGA_FROM_SANDAKPHU.jpg"
+    },
+    {
+      "id": "auli",
+      "name": "Auli",
+      "region": "Chamoli, Uttarakhand, India",
+      "slogan": "Snow days, ski lift rides and hot chai.",
+      "src": "assets/places/auli-day",
+      "credit": "Navi8apr",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Auli_mountains.jpg"
+    },
+    {
+      "id": "nubra-valley",
+      "name": "Nubra Valley",
+      "region": "Leh, Ladakh, India",
+      "slogan": "Sand dunes in the mountains? Nubra says yes.",
+      "src": "assets/places/nubra-valley-day",
+      "credit": "Lianguanlun",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sand_dunes_and_poplars_Nubra_Valley_Ladakh.jpg"
+    },
+    {
+      "id": "chandratal-lake",
+      "name": "Chandratal Lake",
+      "region": "Lahaul and Spiti, Himachal Pradesh, India",
+      "slogan": "The moon's own lake, here on Earth.",
+      "src": "assets/places/chandratal-lake-day",
+      "credit": "Adarsh Patel",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chandra_Taal_(Lake),_HP,_India,_D35_7333_nx01.jpg"
+    },
+    {
+      "id": "yumthang-valley",
+      "name": "Yumthang Valley",
+      "region": "North Sikkim, India",
+      "slogan": "Sikkim's own valley of flowers.",
+      "src": "assets/places/yumthang-valley-day",
+      "credit": "Ujwala Bhat",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yumthang_Valley_2.jpg"
+    },
+    {
+      "id": "chopta-tungnath",
+      "name": "Chopta and Tungnath",
+      "region": "Rudraprayag, Uttarakhand, India",
+      "slogan": "Green meadows, and a temple in the clouds.",
+      "src": "assets/places/chopta-tungnath-day",
+      "credit": "Aditya Siva",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tungnath,_India_(32735073444).jpg"
+    },
+    {
+      "id": "tawang-valley",
+      "name": "Tawang Valley",
+      "region": "Tawang, Arunachal Pradesh, India",
+      "slogan": "Where the mountains whisper prayers.",
+      "src": "assets/places/tawang-valley-day",
+      "credit": "Chandrasen31",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tawang_Monastery_from_a_distance.jpg"
+    },
+    {
+      "id": "zanskar-valley",
+      "name": "Zanskar Valley",
+      "region": "Kargil, Ladakh, India",
+      "slogan": "Remote, rugged and worth every kilometre.",
+      "src": "assets/places/zanskar-valley-day",
+      "credit": "Timothy A. Gonsalves",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Road_Padum_Zanskar_Range_Jun24_A7CR_00818.jpg"
+    },
+    {
+      "id": "sonamarg",
+      "name": "Sonamarg",
+      "region": "Ganderbal, Jammu and Kashmir, India",
+      "slogan": "The meadow of gold lives up to its name.",
+      "src": "assets/places/sonamarg-day",
+      "credit": "Mike Prince",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sonamarg_%22Meadow_of_Gold%22_(14592437483).jpg"
+    },
+    {
+      "id": "chitkul",
+      "name": "Chitkul",
+      "region": "Kinnaur, Himachal Pradesh, India",
+      "slogan": "The last village on the road, the first one you'll miss.",
+      "src": "assets/places/chitkul-day",
+      "credit": "Smathur910",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chitkul_the_last_village_of_India.jpg"
+    },
+    {
+      "id": "harsil-valley",
+      "name": "Harsil Valley",
+      "region": "Uttarkashi, Uttarakhand, India",
+      "slogan": "Apples, pines and the Bhagirathi's song.",
+      "src": "assets/places/harsil-valley-day",
+      "credit": "Harshit SR",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Harsil_Valley,_Uttarkashi,_Uttarakhand.jpg"
+    },
+    {
+      "id": "gulmarg",
+      "name": "Gulmarg",
+      "region": "Baramulla, Jammu and Kashmir, India",
+      "slogan": "Flowers in June, fresh powder in January.",
+      "src": "assets/places/gulmarg-day",
+      "credit": "Slyronit",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gulmarg_3.jpg"
+    },
+    {
+      "id": "mechuka-valley",
+      "name": "Mechuka Valley",
+      "region": "Shi Yomi, Arunachal Pradesh, India",
+      "slogan": "Hidden valley, open skies.",
+      "src": "assets/places/mechuka-valley-day",
+      "credit": "কুমুদ ঘোষ",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Natural_beauty_of_Mechuka,_Arunachal_Pradesh.jpg"
+    },
+    {
+      "id": "kalpa",
+      "name": "Kalpa and Kinnaur Kailash",
+      "region": "Kinnaur, Himachal Pradesh, India",
+      "slogan": "Apple orchards with a view of Kinnaur Kailash.",
+      "src": "assets/places/kalpa-day",
+      "credit": "Anubhav Agarwal, edited by UnpetitproleX",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kinner_Kailash_Mountain_Range_(edited).jpg"
+    },
+    {
+      "id": "gurez-valley",
+      "name": "Gurez Valley",
+      "region": "Bandipora, Jammu and Kashmir, India",
+      "slogan": "Kashmir's best-kept secret.",
+      "src": "assets/places/gurez-valley-day",
+      "credit": "Journo Mohsin",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_04.jpg"
+    },
+    {
+      "id": "tso-moriri",
+      "name": "Tso Moriri",
+      "region": "Leh, Ladakh, India",
+      "slogan": "Wild, quiet and impossibly blue.",
+      "src": "assets/places/tso-moriri-day",
+      "credit": "Ingo Mehling",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tso_Moriri_-_4.jpg"
+    }
+  ]
+}

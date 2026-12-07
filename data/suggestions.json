@@ -1,10 +1,9 @@
 {
-  "ignoreRepos": [
+  "ignore": [
     "durgadas-karmakar07",
     "portfolio-2",
-    "E-Commerce-Website",
     "8SpeedyService.Partner",
     "AnatomyOverview-data"
   ],
-  "skippedByAi": {}
+  "skipped": {}
 }

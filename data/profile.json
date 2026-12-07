@@ -1,0 +1,84 @@
+{
+  "github": "durgadas-karmakar07",
+  "name": "Durgadas Karmakar",
+  "location": "Raghunathpur, West Bengal",
+  "timezone": "Asia/Kolkata",
+  "email": "durgadask96@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/durgadas-karmakar-60ab70429",
+  "portfolio": {
+    "url": "https://durgadaskarmakarportfolio.netlify.app",
+    "repo": "durgadas-karmakar07/portfolio-2",
+    "branch": "main",
+    "page": "public/index.html",
+    "publicDir": "public"
+  },
+  "projects": {
+    "featured": 4,
+    "order": [
+      "RESCUEN",
+      "ScanServe",
+      "SnapRead",
+      "8SpeedyService",
+      "AURA Lifestyle Store",
+      "OmniChat",
+      "AnatomyOverview",
+      "Online Examination System"
+    ],
+    "hidden": [],
+    "extra": [
+      {
+        "name": "OmniChat",
+        "status": { "kind": "progress", "label": "In progress" },
+        "tagline": "Bring-your-own-key AI workspace",
+        "summary": "Chat with OpenAI, Gemini, Claude and Groq models using your own API keys, ask questions about PDFs, and see what every conversation costs in tokens.",
+        "points": [],
+        "stack": "Next.js, TypeScript, FastAPI, PostgreSQL, Firebase",
+        "links": [
+          { "label": "Source code", "url": "https://github.com/durgadas-karmakar07/OmniChat" }
+        ],
+        "icon": "chat"
+      },
+      {
+        "name": "AnatomyOverview",
+        "status": { "kind": "progress", "label": "In progress" },
+        "tagline": "Interactive 3D atlas of the human body",
+        "summary": "Explore the body system by system and layer by layer, with sourced explanations at a basic level and at MBBS level.",
+        "points": [],
+        "stack": "React, Three.js, Tailwind CSS, Vite",
+        "links": [
+          { "label": "Source code", "url": "https://github.com/durgadas-karmakar07/AnatomyOverview" }
+        ],
+        "icon": "layers"
+      }
+    ]
+  },
+  "repoLabels": {
+    "AnatomyOverview-data": "AnatomyOverview",
+    "8SpeedyService.Partner": "8SpeedyService",
+    "E-Commerce-Website": "AURA Lifestyle Store",
+    "portfolio-2": "Portfolio website"
+  },
+  "ignoreRepos": [
+    "durgadas-karmakar07"
+  ],
+  "languages": {
+    "ignore": [
+      "HTML",
+      "CSS",
+      "SCSS",
+      "Shell",
+      "PowerShell",
+      "Batchfile",
+      "Dockerfile",
+      "Makefile",
+      "CMake",
+      "C++",
+      "C",
+      "Swift",
+      "Kotlin",
+      "Objective-C",
+      "Ruby",
+      "PLpgSQL"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+name: Refresh profile
+
+# Rebuilds README.md and the cards in assets/generated/ from the portfolio and live GitHub data.
+# Runs once a day, whenever the profile data or build scripts change on main, and on demand.
+on:
+  schedule:
+    - cron: "17 1 * * *" # 06:47 IST every day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/profile.json"
+      - "scripts/**"
+      - "templates/**"
+      - "assets/fonts/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/refresh-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Build README and cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run build
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A README.md assets/generated data/portfolio.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Refresh profile for $(TZ=Asia/Kolkata date +'%-d %b %Y')"
+          git pull --rebase origin main
+          git push

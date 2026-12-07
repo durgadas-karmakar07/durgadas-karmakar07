@@ -1,0 +1,58 @@
+name: Suggest new projects
+
+# Looks for new public repositories once a day. When one is found, a project entry is drafted
+# and a pull request is opened, so nothing is published on the profile without a review.
+on:
+  schedule:
+    - cron: "41 1 * * *" # 07:11 IST every day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  models: read
+
+concurrency:
+  group: suggest-projects
+  cancel-in-progress: false
+
+jobs:
+  suggest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BRANCH: automation/project-suggestions
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Look for new repositories
+        id: suggest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PR_BODY_PATH: ${{ runner.temp }}/project-suggestions.md
+        run: node scripts/suggest-projects.mjs
+
+      - name: Open or update the pull request
+        if: steps.suggest.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_BODY_PATH: ${{ runner.temp }}/project-suggestions.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add data/profile.json data/suggestions.json
+          git commit -m "Draft entries for new projects"
+          git push --force origin "$BRANCH"
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$BRANCH" --body-file "$PR_BODY_PATH"
+          else
+            gh pr create --head "$BRANCH" --base main --title "Add new projects to the profile" --body-file "$PR_BODY_PATH"
+          fi
