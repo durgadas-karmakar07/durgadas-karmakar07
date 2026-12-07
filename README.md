@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Tawang Valley, Tawang, Arunachal Pradesh, India. Photo by Chandrasen31, <a href="https://commons.wikimedia.org/wiki/File:Tawang_Monastery_from_a_distance.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 7 Dec 2026, 20:45 IST.</sub>
+<sub>Header photo: Tawang Valley, Tawang, Arunachal Pradesh, India. Photo by Chandrasen31, <a href="https://commons.wikimedia.org/wiki/File:Tawang_Monastery_from_a_distance.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 7 Dec 2026, 20:52 IST.</sub>
