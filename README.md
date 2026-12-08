@@ -89,7 +89,7 @@ EDU TANTR, remote<br>
 
 ## Activity
 
-<img src="assets/generated/activity.svg" width="100%" alt="117 contributions in the last year.">
+<img src="assets/generated/activity.svg" width="100%" alt="118 contributions in the last year.">
 
 ## Contact
 
@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Tawang Valley, Tawang, Arunachal Pradesh, India. Photo by Chandrasen31, <a href="https://commons.wikimedia.org/wiki/File:Tawang_Monastery_from_a_distance.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 7 Dec 2026, 20:52 IST.</sub>
+<sub>Header photo: Zanskar Valley, Kargil, Ladakh, India. Photo by Timothy A. Gonsalves, <a href="https://commons.wikimedia.org/wiki/File:Road_Padum_Zanskar_Range_Jun24_A7CR_00818.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 8 Dec 2026, 17:20 IST.</sub>
