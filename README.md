@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Zanskar Valley, Kargil, Ladakh, India. Photo by Timothy A. Gonsalves, <a href="https://commons.wikimedia.org/wiki/File:Road_Padum_Zanskar_Range_Jun24_A7CR_00818.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 8 Dec 2026, 17:20 IST.</sub>
+<sub>Header photo: Sonamarg, Ganderbal, Jammu and Kashmir, India. Photo by Mike Prince, <a href="https://commons.wikimedia.org/wiki/File:Sonamarg_%22Meadow_of_Gold%22_(14592437483).jpg">CC BY 2.0</a>. A different place from my portfolio is shown each day. Last refreshed 9 Dec 2026, 18:13 IST.</sub>
