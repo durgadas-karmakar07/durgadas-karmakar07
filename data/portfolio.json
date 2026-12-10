@@ -3,7 +3,7 @@
     "role": "Full-stack and Flutter developer",
     "lead": "I build web and mobile apps for everyday problems close to home: an SOS app for personal safety, QR ordering for small cafés, and on-demand help for roadside breakdowns.",
     "status": "Final-year B.Tech IT student, open to internships and 2027 graduate roles",
-    "resume": "assets/Durga_Das_Karmakar_Resume.pdf"
+    "resume": "assets/Durgadas_Karmakar_Resume.pdf"
   },
   "projects": [
     {
@@ -13,9 +13,10 @@
         "label": "Live on Google Play"
       },
       "tagline": "Personal safety app, built with a team",
-      "summary": "One touch, or three presses of the volume key even when the phone is locked, raises an SOS. A siren starts, the live location goes to emergency contacts, and RESCUEN users within 1 km are alerted.",
+      "summary": "One touch, or three presses of the volume key even when the phone is locked, raises an SOS. A siren starts, the live location goes to emergency contacts, and RESCUEN users within 1 km are alerted. It also has one-tap calls to 112, 1091 and 108, an evidence vault for recordings, a Follow-Me journey mode and a fake call.",
       "points": [
         "I built the Firebase backend (sign-in, real-time data and storage) and the app's Flutter screens.",
+        "Designed how users, emergency contacts, alerts and live locations are stored and synced, so an alert reaches people within seconds.",
         "Rated 4.8 out of 5 from 5 reviews on Google Play."
       ],
       "stack": "Flutter, Dart, Firebase, GPS",
@@ -25,7 +26,7 @@
           "url": "https://play.google.com/store/apps/details?id=com.officialrescuen.app"
         },
         {
-          "label": "Source code",
+          "label": "Project notes",
           "url": "https://github.com/durgadas-karmakar07/RESCUEN"
         }
       ],
@@ -40,11 +41,13 @@
       "tagline": "QR ordering for small cafés",
       "summary": "Customers scan a QR code, order from their own phone with no app or login, and pay after eating by UPI or cash. The kitchen sees each order live and taps Ready once; the owner sees who has not paid.",
       "points": [
-        "Live kitchen screen and order status with Socket.io, while REST handles every change.",
+        "Owners sign up, build a menu with photos, categories and a sold-out switch, and print a QR poster for the menu board.",
+        "Live kitchen screen with a sound for new orders; the customer's phone updates over Socket.io, while REST handles every change.",
+        "Pay after eating: the UPI app opens with the amount filled in, and the money goes straight to the café's own UPI ID with no payment gateway.",
         "Prices checked on the server, zod validation, bcrypt and JWT auth, rate limiting and a strict Content Security Policy.",
-        "Built for a real café in Durgapur."
+        "Built for a real café in Durgapur and tested end to end on a real phone with the printed QR."
       ],
-      "stack": "React 19, Express 5, MongoDB, Socket.io, Tailwind CSS",
+      "stack": "React 19, Express 5, MongoDB, Socket.io, Tailwind CSS, Cloudinary",
       "links": [
         {
           "label": "Live demo",
@@ -58,15 +61,44 @@
       "glyph": "<rect x=\"7\" y=\"7\" width=\"13\" height=\"13\" rx=\"2\"/><rect x=\"28\" y=\"7\" width=\"13\" height=\"13\" rx=\"2\"/><rect x=\"7\" y=\"28\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M11.5 11.5h4v4h-4zM32.5 11.5h4v4h-4zM11.5 32.5h4v4h-4zM28 28h4v4M36 28h5M28 36v5h5M37 35v6h4M41 32v1\"/>"
     },
     {
+      "name": "AnatomyOverview",
+      "status": {
+        "kind": "live",
+        "label": "Live, first part done"
+      },
+      "tagline": "3D human anatomy atlas in the browser",
+      "summary": "A free 3D atlas of the human body for students. Turn the body around, peel it layer by layer from the skin down to the organs, search any part by its English or Latin name, and share the exact view as a link.",
+      "points": [
+        "3,693 selectable parts in 18 layers across nine body systems, built from the open Z-Anatomy models. Only the skeleton loads first; other systems load when their layer is switched on.",
+        "About six million triangles drawn as roughly 40 batched meshes, so all nine systems stay interactive; picking uses a bounding-volume tree built in idle time.",
+        "Isolate, ghost, hide, multi-select and 50-step undo and redo. The whole view is saved in a short, versioned link.",
+        "Typo-tolerant search, full keyboard support, and a Blender and Python pipeline that compresses the models with meshoptimizer."
+      ],
+      "stack": "React 19, three.js, React Three Fiber, Zustand, Tailwind CSS, Blender, Python, Vitest",
+      "links": [
+        {
+          "label": "Live site",
+          "url": "https://anatomyoverview.netlify.app/"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/durgadas-karmakar07/AnatomyOverview"
+        }
+      ],
+      "glyph": "<circle cx=\"24\" cy=\"8.5\" r=\"4\"/><path d=\"M24 12.5v14M16.5 16.5 24 19.5l7.5-3M24 26.5l-5 15M24 26.5l5 15\"/><ellipse cx=\"24\" cy=\"27\" rx=\"20\" ry=\"6.5\" stroke-dasharray=\"2.5 4\"/>"
+    },
+    {
       "name": "SnapRead",
       "status": {
         "kind": "live",
         "label": "Live"
       },
       "tagline": "AI webpage summariser",
-      "summary": "Paste any public link. The server keeps only the text a reader would see, and Google Gemini returns a headline, a short summary, key takeaways and the reading time.",
+      "summary": "Paste any public link. The server keeps only the text a reader would see, and Google Gemini returns a headline, a short summary, key takeaways, topic tags and the reading time.",
       "points": [
-        "Protection against server-side request forgery, per-IP rate limiting and an offline fallback summariser.",
+        "Gemini must answer in JSON that matches a schema; the server parses and cleans it before it reaches the browser.",
+        "The page text is treated as untrusted data in the prompt and escaped against prompt injection, with unit tests for it.",
+        "Protection against server-side request forgery (checked again after the DNS lookup and on every redirect), per-IP rate limiting and an offline fallback summariser.",
         "Unit and Playwright end-to-end tests running in GitHub Actions.",
         "Built for an Indus Net Technologies (INT.) assignment."
       ],
@@ -90,17 +122,22 @@
         "label": "Preparing for launch"
       },
       "tagline": "On-demand roadside mechanics",
-      "summary": "Like ride-hailing, but for vehicle repairs in Durgapur: drop a pin, describe the problem, and the first verified mechanic nearby to accept is tracked live on a map.",
+      "summary": "Like ride-hailing, but for vehicle repairs in Durgapur: drop a pin, pick the vehicle and the problem, and the first verified mechanic nearby to accept is tracked live on a map. Work starts only when the customer shares a 4-digit Start OTP, and ends with a digital repair bill and a rating.",
       "points": [
-        "Customer and mechanic apps on one Supabase backend with Postgres, PostGIS, row-level security and Edge Functions.",
-        "Razorpay UPI payments verified on the server, with automatic refunds.",
-        "An assistant that suggests likely causes and typical repair costs in English, Hindi or Bengali."
+        "Two Android apps, one for customers and one for mechanics, on one Supabase backend with Postgres, PostGIS, row-level security and Edge Functions.",
+        "Mechanics get nearby requests as a full-screen alert that rings like a phone call, with the vehicle, the distance and the customer's voice note.",
+        "A small platform fee paid by UPI through Razorpay, verified on the server, with automatic refunds; the repair charge goes straight to the mechanic.",
+        "8Speedy Assist suggests likely causes, urgency and a typical repair cost in English, Hindi or Bengali."
       ],
-      "stack": "Flutter, Supabase, PostGIS, Razorpay",
+      "stack": "Flutter, Dart, Kotlin, Supabase, PostGIS, Razorpay",
       "links": [
         {
-          "label": "Source code",
+          "label": "Customer app code",
           "url": "https://github.com/durgadas-karmakar07/8SpeedyService"
+        },
+        {
+          "label": "Mechanic app code",
+          "url": "https://github.com/durgadas-karmakar07/8SpeedyService.Partner"
         }
       ],
       "glyph": "<path d=\"M7 40c9 0 7-13 16-13s7-12 16-12\"/><circle cx=\"7\" cy=\"40\" r=\"3\"/><path d=\"M39 4a6 6 0 0 1 6 6c0 4.5-6 10-6 10s-6-5.5-6-10a6 6 0 0 1 6-6z\"/><circle cx=\"39\" cy=\"10\" r=\"2\"/>"
@@ -112,13 +149,14 @@
         "label": "Source code"
       },
       "tagline": "E-commerce platform for a single store",
-      "summary": "A shopping storefront and an admin panel for products, inventory, orders, returns and coupons, designed for one store owner.",
+      "summary": "A shopping storefront and an admin panel for products, inventory, orders, returns and coupons, designed for one store owner. Shoppers get search with filters, size and colour variants, a wishlist and a six-step order tracker.",
       "points": [
-        "An order state machine and an inventory audit log on the backend.",
-        "Razorpay-ready checkout with payments verified on the server.",
-        "Admin analytics, CSV reports and 17 integration tests with Vitest."
+        "A strict order state machine on the backend, and an inventory audit log that records who changed stock, when and why.",
+        "Admin dashboard with KPIs from the database, revenue charts, returns and refunds, a coupon engine and CSV reports.",
+        "Razorpay-ready checkout with payments verified on the server, plus a demo payment mode.",
+        "17 integration tests with Vitest; it falls back to an in-memory MongoDB when no database is running."
       ],
-      "stack": "React, TypeScript, Tailwind CSS, Express, MongoDB",
+      "stack": "React, TypeScript, Tailwind CSS, Express, MongoDB, Zod, Recharts, Vitest",
       "links": [
         {
           "label": "Source code",
@@ -136,7 +174,9 @@
       "tagline": "Exam portal in the browser, my first web project",
       "summary": "Admins write multiple-choice papers and publish grade cards; students sign in with their roll number, take a timed test and see their result straight away.",
       "points": [
-        "Countdown timer, automatic marking and printable grade cards with letter grades and SGPA.",
+        "Countdown timer with automatic submission, a question palette and mark for review; answers survive a page refresh.",
+        "Exam integrity checks in the browser: switching tabs, restricted shortcuts or split screen give a warning, and three warnings submit the exam.",
+        "Results published in batches, and printable grade cards with letter grades and SGPA.",
         "One-time passwords by email through EmailJS; data stays in the browser, as there is no backend yet."
       ],
       "stack": "HTML, CSS, JavaScript, EmailJS",
@@ -205,7 +245,7 @@
         },
         {
           "name": "React",
-          "where": "ScanServe, SnapRead"
+          "where": "ScanServe, AnatomyOverview, SnapRead"
         },
         {
           "name": "Node.js and Express",
@@ -222,6 +262,10 @@
         {
           "name": "Socket.io",
           "where": "ScanServe"
+        },
+        {
+          "name": "three.js and React Three Fiber",
+          "where": "AnatomyOverview"
         },
         {
           "name": "TypeScript",
@@ -270,8 +314,12 @@
           "where": "Daily practice in C++"
         },
         {
+          "name": "Java",
+          "where": "Wipro TalentNext Java Full Stack course"
+        },
+        {
           "name": "Python",
-          "where": "AI internship"
+          "where": "AI internship, AnatomyOverview model scripts"
         },
         {
           "name": "DBMS and SQL",
@@ -320,17 +368,17 @@
       "date": "September 2, 2026",
       "id": "331303761ODCOFA",
       "image": "assets/certificates/oracle-data-center-foundations.jpg",
-      "verify": "",
+      "verify": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=A9E4FE675C580543C44A86F9BBC0BF719E8B6FA58867637400950E355DA54FB4",
       "note": "Oracle Certified Foundations Associate, recognised by Oracle Corporation."
     },
     {
-      "name": "OCI 2025 Certified Generative AI Professional",
-      "issuer": "Oracle University",
-      "date": "",
-      "id": "",
-      "image": "",
-      "verify": "",
-      "note": "Certificate available on request."
+      "name": "Java Full Stack, TalentNext Digital Skills Readiness Program",
+      "issuer": "Wipro TalentNext",
+      "date": "July to October 2026",
+      "id": "TNext-SE-2026-J_260300169",
+      "image": "assets/certificates/wipro-talentnext-java-full-stack.jpg",
+      "verify": "https://drive.google.com/file/d/1tzhl1sWzopzVVnQky_HXTbiKFNI2cjta/view?usp=drivesdk",
+      "note": "Tech skill course completion certificate from Wipro Limited."
     },
     {
       "name": "Artificial Intelligence Internship",

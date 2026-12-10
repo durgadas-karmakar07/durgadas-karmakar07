@@ -8,13 +8,13 @@
 
 <p align="center">
   <a href="https://durgadaskarmakarportfolio.netlify.app"><img src="assets/generated/link-portfolio.svg" height="38" alt="Portfolio"></a>&nbsp;
-  <a href="https://durgadaskarmakarportfolio.netlify.app/assets/Durga_Das_Karmakar_Resume.pdf"><img src="assets/generated/link-resume.svg" height="38" alt="Resume"></a>&nbsp;
+  <a href="https://durgadaskarmakarportfolio.netlify.app/assets/Durgadas_Karmakar_Resume.pdf"><img src="assets/generated/link-resume.svg" height="38" alt="Resume"></a>&nbsp;
   <a href="https://www.linkedin.com/in/durgadas-karmakar-60ab70429"><img src="assets/generated/link-linkedin.svg" height="38" alt="LinkedIn"></a>&nbsp;
   <a href="mailto:durgadask96@gmail.com"><img src="assets/generated/link-email.svg" height="38" alt="Email"></a>&nbsp;
   <a href="https://play.google.com/store/apps/details?id=com.officialrescuen.app"><img src="assets/generated/link-google-play.svg" height="38" alt="Google Play"></a>
 </p>
 
-<img src="assets/generated/now.svg" width="100%" alt="Currently building AnatomyOverview.">
+<img src="assets/generated/now.svg" width="100%" alt="Currently building Portfolio website.">
 
 ## About
 
@@ -27,7 +27,7 @@ I care about the parts users never see: input validation, rate limiting, tests a
 ## Selected work
 
 <a href="https://play.google.com/store/apps/details?id=com.officialrescuen.app"><img src="assets/generated/project-rescuen.svg" width="100%" alt="RESCUEN: Personal safety app, built with a team"></a>
-<p><a href="https://play.google.com/store/apps/details?id=com.officialrescuen.app">Google Play</a> &nbsp;·&nbsp; <a href="https://github.com/durgadas-karmakar07/RESCUEN">Source code</a></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.officialrescuen.app">Google Play</a> &nbsp;·&nbsp; <a href="https://github.com/durgadas-karmakar07/RESCUEN">Project notes</a></p>
 
 <a href="https://scanserve-cafe.netlify.app"><img src="assets/generated/project-scanserve.svg" width="100%" alt="ScanServe: QR ordering for small cafés"></a>
 <p><a href="https://scanserve-cafe.netlify.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/durgadas-karmakar07/ScanServe">Source code</a></p>
@@ -36,7 +36,7 @@ I care about the parts users never see: input validation, rate limiting, tests a
 <p><a href="https://snapread01.netlify.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/durgadas-karmakar07/SnapRead">Source code</a></p>
 
 <a href="https://github.com/durgadas-karmakar07/8SpeedyService"><img src="assets/generated/project-8speedyservice.svg" width="100%" alt="8SpeedyService: On-demand roadside mechanics"></a>
-<p><a href="https://github.com/durgadas-karmakar07/8SpeedyService">Source code</a></p>
+<p><a href="https://github.com/durgadas-karmakar07/8SpeedyService">Customer app code</a> &nbsp;·&nbsp; <a href="https://github.com/durgadas-karmakar07/8SpeedyService.Partner">Mechanic app code</a></p>
 
 <a href="https://github.com/durgadas-karmakar07/E-Commerce-Website"><img src="assets/generated/project-aura-lifestyle-store.svg" width="100%" alt="AURA Lifestyle Store: E-commerce platform for a single store"></a>
 <p><a href="https://github.com/durgadas-karmakar07/E-Commerce-Website">Source code</a></p>
@@ -75,12 +75,12 @@ EDU TANTR, remote<br>
 
 ## Skills
 
-<img src="assets/generated/skills.svg" width="100%" alt="Web: JavaScript, React, Node.js and Express, MongoDB and Mongoose, REST APIs and JWT, Socket.io, TypeScript, HTML and CSS. Mobile and cloud: Flutter and Dart, Firebase, Supabase and PostgreSQL, Razorpay, Gemini API, Google Play Console. Computer science: Data structures and algorithms, Python, DBMS and SQL, Object-oriented programming, Machine learning basics. Tools and practice: Git and GitHub Actions, Netlify and Render, Playwright and Vitest, Postman, Web security">
+<img src="assets/generated/skills.svg" width="100%" alt="Web: JavaScript, React, Node.js and Express, MongoDB and Mongoose, REST APIs and JWT, Socket.io, three.js and React Three Fiber, TypeScript, HTML and CSS. Mobile and cloud: Flutter and Dart, Firebase, Supabase and PostgreSQL, Razorpay, Gemini API, Google Play Console. Computer science: Data structures and algorithms, Java, Python, DBMS and SQL, Object-oriented programming, Machine learning basics. Tools and practice: Git and GitHub Actions, Netlify and Render, Playwright and Vitest, Postman, Web security">
 
 ## Certifications
 
-- **Oracle Data Center Operations Certified Foundations Associate** · Oracle University, Sep 2026<br><sub>[View certificate](https://durgadaskarmakarportfolio.netlify.app/assets/certificates/oracle-data-center-foundations.jpg) · Credential ID `331303761ODCOFA`</sub>
-- **OCI 2025 Certified Generative AI Professional** · Oracle University<br><sub>Certificate available on request.</sub>
+- **Oracle Data Center Operations Certified Foundations Associate** · Oracle University, Sep 2026<br><sub>[View certificate](https://durgadaskarmakarportfolio.netlify.app/assets/certificates/oracle-data-center-foundations.jpg) · [Verify](https://catalog-education.oracle.com/ords/certview/sharebadge?id=A9E4FE675C580543C44A86F9BBC0BF719E8B6FA58867637400950E355DA54FB4) · Credential ID `331303761ODCOFA`</sub>
+- **Java Full Stack, TalentNext Digital Skills Readiness Program** · Wipro TalentNext, Jul to Oct 2026<br><sub>[View certificate](https://durgadaskarmakarportfolio.netlify.app/assets/certificates/wipro-talentnext-java-full-stack.jpg) · [Verify](https://drive.google.com/file/d/1tzhl1sWzopzVVnQky_HXTbiKFNI2cjta/view?usp=drivesdk) · Credential ID `TNext-SE-2026-J_260300169`</sub>
 - **Artificial Intelligence Internship** · EDU TANTR, Aug 2025 to Oct 2025<br><sub>[View certificate](https://durgadaskarmakarportfolio.netlify.app/assets/certificates/edutantr-ai-internship.jpg)</sub>
 - **Artificial Intelligence Course Completion** · EDU TANTR, 2025<br><sub>[View certificate](https://durgadaskarmakarportfolio.netlify.app/assets/certificates/edutantr-ai-course-completion.jpg)</sub>
 - **Database Systems: SQL, Indexing, Query Optimization, Transactions and Distributed Databases** · Cursa, May 2026<br><sub>[View certificate](https://durgadaskarmakarportfolio.netlify.app/assets/certificates/cursa-database-systems.jpg) · [Verify](https://cursa.app/pt/my-certificate) · Credential ID `784d08cc8b4a40350fd23d00348e8152`</sub>
@@ -89,7 +89,7 @@ EDU TANTR, remote<br>
 
 ## Activity
 
-<img src="assets/generated/activity.svg" width="100%" alt="118 contributions in the last year.">
+<img src="assets/generated/activity.svg" width="100%" alt="120 contributions in the last year.">
 
 ## Contact
 
@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Sonamarg, Ganderbal, Jammu and Kashmir, India. Photo by Mike Prince, <a href="https://commons.wikimedia.org/wiki/File:Sonamarg_%22Meadow_of_Gold%22_(14592437483).jpg">CC BY 2.0</a>. A different place from my portfolio is shown each day. Last refreshed 9 Dec 2026, 18:13 IST.</sub>
+<sub>Header photo: Chitkul, Kinnaur, Himachal Pradesh, India. Photo by Smathur910, <a href="https://commons.wikimedia.org/wiki/File:Chitkul_the_last_village_of_India.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 10 Dec 2026, 20:51 IST.</sub>
