@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Chitkul, Kinnaur, Himachal Pradesh, India. Photo by Smathur910, <a href="https://commons.wikimedia.org/wiki/File:Chitkul_the_last_village_of_India.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 10 Dec 2026, 20:51 IST.</sub>
+<sub>Header photo: Harsil Valley, Uttarkashi, Uttarakhand, India. Photo by Harshit SR, <a href="https://commons.wikimedia.org/wiki/File:Harsil_Valley,_Uttarkashi,_Uttarakhand.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 11 Dec 2026, 21:51 IST.</sub>
