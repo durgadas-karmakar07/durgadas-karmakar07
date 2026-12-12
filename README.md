@@ -14,7 +14,7 @@
   <a href="https://play.google.com/store/apps/details?id=com.officialrescuen.app"><img src="assets/generated/link-google-play.svg" height="38" alt="Google Play"></a>
 </p>
 
-<img src="assets/generated/now.svg" width="100%" alt="Currently building Portfolio website.">
+<img src="assets/generated/now.svg" width="100%" alt="Currently building AnatomyOverview.">
 
 ## About
 
@@ -89,7 +89,7 @@ EDU TANTR, remote<br>
 
 ## Activity
 
-<img src="assets/generated/activity.svg" width="100%" alt="120 contributions in the last year.">
+<img src="assets/generated/activity.svg" width="100%" alt="122 contributions in the last year.">
 
 ## Contact
 
@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Harsil Valley, Uttarkashi, Uttarakhand, India. Photo by Harshit SR, <a href="https://commons.wikimedia.org/wiki/File:Harsil_Valley,_Uttarkashi,_Uttarakhand.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 11 Dec 2026, 21:51 IST.</sub>
+<sub>Header photo: Gulmarg, Baramulla, Jammu and Kashmir, India. Photo by Slyronit, <a href="https://commons.wikimedia.org/wiki/File:Gulmarg_3.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 12 Dec 2026, 21:04 IST.</sub>
