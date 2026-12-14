@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Mechuka Valley, Shi Yomi, Arunachal Pradesh, India. Photo by কুমুদ ঘোষ, <a href="https://commons.wikimedia.org/wiki/File:Natural_beauty_of_Mechuka,_Arunachal_Pradesh.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 13 Dec 2026, 19:54 IST.</sub>
+<sub>Header photo: Kalpa and Kinnaur Kailash, Kinnaur, Himachal Pradesh, India. Photo by Anubhav Agarwal, edited by UnpetitproleX, <a href="https://commons.wikimedia.org/wiki/File:Kinner_Kailash_Mountain_Range_(edited).jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 14 Dec 2026, 21:05 IST.</sub>
