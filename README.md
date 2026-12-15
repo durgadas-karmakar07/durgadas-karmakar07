@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Kalpa and Kinnaur Kailash, Kinnaur, Himachal Pradesh, India. Photo by Anubhav Agarwal, edited by UnpetitproleX, <a href="https://commons.wikimedia.org/wiki/File:Kinner_Kailash_Mountain_Range_(edited).jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 14 Dec 2026, 21:05 IST.</sub>
+<sub>Header photo: Tso Moriri, Leh, Ladakh, India. Photo by Ingo Mehling, <a href="https://commons.wikimedia.org/wiki/File:Tso_Moriri_-_4.jpg">CC BY-SA 3.0</a>. A different place from my portfolio is shown each day. Last refreshed 16 Dec 2026, 01:47 IST.</sub>
