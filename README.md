@@ -89,7 +89,7 @@ EDU TANTR, remote<br>
 
 ## Activity
 
-<img src="assets/generated/activity.svg" width="100%" alt="125 contributions in the last year.">
+<img src="assets/generated/activity.svg" width="100%" alt="127 contributions in the last year.">
 
 ## Contact
 
@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Tso Moriri, Leh, Ladakh, India. Photo by Ingo Mehling, <a href="https://commons.wikimedia.org/wiki/File:Tso_Moriri_-_4.jpg">CC BY-SA 3.0</a>. A different place from my portfolio is shown each day. Last refreshed 16 Dec 2026, 17:50 IST.</sub>
+<sub>Header photo: Mount Fuji, Yamanashi and Shizuoka, Japan. Photo by Romain Guy, <a href="https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg">CC0</a>. A different place from my portfolio is shown each day. Last refreshed 17 Dec 2026, 12:43 IST.</sub>
