@@ -14,7 +14,7 @@
   <a href="https://play.google.com/store/apps/details?id=com.officialrescuen.app"><img src="assets/generated/link-google-play.svg" height="38" alt="Google Play"></a>
 </p>
 
-<img src="assets/generated/now.svg" width="100%" alt="Currently building ScanServe.">
+<img src="assets/generated/now.svg" width="100%" alt="Currently building nemo-ai-finance.">
 
 ## About
 
@@ -89,7 +89,7 @@ EDU TANTR, remote<br>
 
 ## Activity
 
-<img src="assets/generated/activity.svg" width="100%" alt="127 contributions in the last year.">
+<img src="assets/generated/activity.svg" width="100%" alt="133 contributions in the last year.">
 
 ## Contact
 
@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Mount Fuji, Yamanashi and Shizuoka, Japan. Photo by Romain Guy, <a href="https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg">CC0</a>. A different place from my portfolio is shown each day. Last refreshed 17 Dec 2026, 12:43 IST.</sub>
+<sub>Header photo: Oeschinen Lake, Kandersteg, Bernese Oberland, Switzerland. Photo by Martin Thurnherr, <a href="https://commons.wikimedia.org/wiki/File:Oeschinensee_0437.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 18 Dec 2026, 12:01 IST.</sub>
