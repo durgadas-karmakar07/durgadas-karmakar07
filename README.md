@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Oeschinen Lake, Kandersteg, Bernese Oberland, Switzerland. Photo by Martin Thurnherr, <a href="https://commons.wikimedia.org/wiki/File:Oeschinensee_0437.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 18 Dec 2026, 12:01 IST.</sub>
+<sub>Header photo: Sydney Opera House and Harbour Bridge, Sydney, New South Wales, Australia. Photo by Christian Mehlführer, <a href="https://commons.wikimedia.org/wiki/File:MC_Sydney_Opera_House.jpg">CC BY 2.5</a>. A different place from my portfolio is shown each day. Last refreshed 19 Dec 2026, 11:39 IST.</sub>
