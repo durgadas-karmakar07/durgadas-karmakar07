@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Sydney Opera House and Harbour Bridge, Sydney, New South Wales, Australia. Photo by Christian Mehlführer, <a href="https://commons.wikimedia.org/wiki/File:MC_Sydney_Opera_House.jpg">CC BY 2.5</a>. A different place from my portfolio is shown each day. Last refreshed 19 Dec 2026, 11:39 IST.</sub>
+<sub>Header photo: Palace of Westminster and Big Ben, London, United Kingdom. Photo by Bjørn Erik Pedersen, <a href="https://commons.wikimedia.org/wiki/File:Big_Ben_at_sunrise,_2016.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 20 Dec 2026, 11:44 IST.</sub>
