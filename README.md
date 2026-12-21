@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Palace of Westminster and Big Ben, London, United Kingdom. Photo by Bjørn Erik Pedersen, <a href="https://commons.wikimedia.org/wiki/File:Big_Ben_at_sunrise,_2016.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 20 Dec 2026, 11:44 IST.</sub>
+<sub>Header photo: Grand Canal and Santa Maria della Salute, Venice, Italy. Photo by Paul Colin Hennig, <a href="https://commons.wikimedia.org/wiki/File:The_Grand_Canal_looking_toward_Santa_Maria_della_Salute,_Venice_(2023).jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 21 Dec 2026, 12:44 IST.</sub>
