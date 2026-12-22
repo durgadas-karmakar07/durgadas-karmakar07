@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Grand Canal and Santa Maria della Salute, Venice, Italy. Photo by Paul Colin Hennig, <a href="https://commons.wikimedia.org/wiki/File:The_Grand_Canal_looking_toward_Santa_Maria_della_Salute,_Venice_(2023).jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 21 Dec 2026, 12:44 IST.</sub>
+<sub>Header photo: Meili Snow Mountain, Deqin County, Yunnan, China. Photo by 瑞丽江的河水, <a href="https://commons.wikimedia.org/wiki/File:%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%E5%B3%B0_-_2025-05-10_IMG_3511.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 22 Dec 2026, 13:00 IST.</sub>
