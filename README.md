@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Meili Snow Mountain, Deqin County, Yunnan, China. Photo by 瑞丽江的河水, <a href="https://commons.wikimedia.org/wiki/File:%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%E5%B3%B0_-_2025-05-10_IMG_3511.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 22 Dec 2026, 13:00 IST.</sub>
+<sub>Header photo: Santa Maddalena, Val di Funes, South Tyrol, Italy. Photo by Wolfgang Moroder, <a href="https://commons.wikimedia.org/wiki/File:Villn%C3%B6%C3%9F_Johanniskapelle_mit_Geisler.jpg">CC BY-SA 3.0</a>. A different place from my portfolio is shown each day. Last refreshed 23 Dec 2026, 12:42 IST.</sub>
