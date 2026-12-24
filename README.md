@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Santa Maddalena, Val di Funes, South Tyrol, Italy. Photo by Wolfgang Moroder, <a href="https://commons.wikimedia.org/wiki/File:Villn%C3%B6%C3%9F_Johanniskapelle_mit_Geisler.jpg">CC BY-SA 3.0</a>. A different place from my portfolio is shown each day. Last refreshed 23 Dec 2026, 12:42 IST.</sub>
+<sub>Header photo: Panchachuli Peaks, Pithoragarh, Uttarakhand, India. Photo by त्रिलोक सिंह राणा, <a href="https://commons.wikimedia.org/wiki/File:Panchachuli_from_khalia_tanti_Trilok2.jpg">CC BY-SA 3.0</a>. A different place from my portfolio is shown each day. Last refreshed 24 Dec 2026, 12:53 IST.</sub>
