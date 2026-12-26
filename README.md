@@ -14,7 +14,7 @@
   <a href="https://play.google.com/store/apps/details?id=com.officialrescuen.app"><img src="assets/generated/link-google-play.svg" height="38" alt="Google Play"></a>
 </p>
 
-<img src="assets/generated/now.svg" width="100%" alt="Currently building OmniChat.">
+<img src="assets/generated/now.svg" width="100%" alt="Currently building AnatomyOverview.">
 
 ## About
 
@@ -89,7 +89,7 @@ EDU TANTR, remote<br>
 
 ## Activity
 
-<img src="assets/generated/activity.svg" width="100%" alt="138 contributions in the last year.">
+<img src="assets/generated/activity.svg" width="100%" alt="167 contributions in the last year.">
 
 ## Contact
 
@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Valley of Flowers, Chamoli, Uttarakhand, India. Photo by Rohit Sharma, edited by UnpetitproleX, <a href="https://commons.wikimedia.org/wiki/File:Valley_of_flowers_national_park,_Uttarakhand,_India_03_(edit).jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 25 Dec 2026, 13:08 IST.</sub>
+<sub>Header photo: Pangong Tso, Leh, Ladakh, India. Photo by Stanzin1945, <a href="https://commons.wikimedia.org/wiki/File:Pangong_Tso_in_eastern_Ladakh(Changthang).jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 26 Dec 2026, 12:43 IST.</sub>
