@@ -89,7 +89,7 @@ EDU TANTR, remote<br>
 
 ## Activity
 
-<img src="assets/generated/activity.svg" width="100%" alt="167 contributions in the last year.">
+<img src="assets/generated/activity.svg" width="100%" alt="188 contributions in the last year.">
 
 ## Contact
 
@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Pangong Tso, Leh, Ladakh, India. Photo by Stanzin1945, <a href="https://commons.wikimedia.org/wiki/File:Pangong_Tso_in_eastern_Ladakh(Changthang).jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 26 Dec 2026, 12:43 IST.</sub>
+<sub>Header photo: Spiti Valley and Key Monastery, Lahaul and Spiti, Himachal Pradesh, India. Photo by Prasad Gaude, <a href="https://commons.wikimedia.org/wiki/File:Key_Monastery_-_Spiti_-Himachal_Pradesh_MG_6796.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 27 Dec 2026, 12:37 IST.</sub>
