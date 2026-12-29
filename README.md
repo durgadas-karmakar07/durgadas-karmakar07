@@ -89,7 +89,7 @@ EDU TANTR, remote<br>
 
 ## Activity
 
-<img src="assets/generated/activity.svg" width="100%" alt="191 contributions in the last year.">
+<img src="assets/generated/activity.svg" width="100%" alt="192 contributions in the last year.">
 
 ## Contact
 
@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Gurudongmar Lake, North Sikkim, India. Photo by Yoghya, edited by UnpetitproleX, <a href="https://commons.wikimedia.org/wiki/File:Gurudongmar_Lake_Sikkim,_India_(edit).jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 28 Dec 2026, 13:31 IST.</sub>
+<sub>Header photo: Sandakphu, Darjeeling, West Bengal, India. Photo by Rajat63ghosh, <a href="https://commons.wikimedia.org/wiki/File:A_VIEW_OF_MT.KANCHANJUNGA_FROM_SANDAKPHU.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 29 Dec 2026, 13:47 IST.</sub>
