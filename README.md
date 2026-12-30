@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Sandakphu, Darjeeling, West Bengal, India. Photo by Rajat63ghosh, <a href="https://commons.wikimedia.org/wiki/File:A_VIEW_OF_MT.KANCHANJUNGA_FROM_SANDAKPHU.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 29 Dec 2026, 13:47 IST.</sub>
+<sub>Header photo: Auli, Chamoli, Uttarakhand, India. Photo by Navi8apr, <a href="https://commons.wikimedia.org/wiki/File:Auli_mountains.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 30 Dec 2026, 13:22 IST.</sub>
