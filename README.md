@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Auli, Chamoli, Uttarakhand, India. Photo by Navi8apr, <a href="https://commons.wikimedia.org/wiki/File:Auli_mountains.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 30 Dec 2026, 13:22 IST.</sub>
+<sub>Header photo: Nubra Valley, Leh, Ladakh, India. Photo by Lianguanlun, <a href="https://commons.wikimedia.org/wiki/File:Sand_dunes_and_poplars_Nubra_Valley_Ladakh.jpg">CC BY 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 31 Dec 2026, 13:25 IST.</sub>
