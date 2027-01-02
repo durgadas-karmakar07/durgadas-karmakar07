@@ -89,7 +89,7 @@ EDU TANTR, remote<br>
 
 ## Activity
 
-<img src="assets/generated/activity.svg" width="100%" alt="235 contributions in the last year.">
+<img src="assets/generated/activity.svg" width="100%" alt="265 contributions in the last year.">
 
 ## Contact
 
@@ -101,4 +101,4 @@ I'm looking for SDE, full-stack and mobile internships and 2027 graduate roles. 
 
 ---
 
-<sub>Header photo: Chandratal Lake, Lahaul and Spiti, Himachal Pradesh, India. Photo by Adarsh Patel, <a href="https://commons.wikimedia.org/wiki/File:Chandra_Taal_(Lake),_HP,_India,_D35_7333_nx01.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 1 Jan 2027, 13:40 IST.</sub>
+<sub>Header photo: Yumthang Valley, North Sikkim, India. Photo by Ujwala Bhat, <a href="https://commons.wikimedia.org/wiki/File:Yumthang_Valley_2.jpg">CC BY-SA 4.0</a>. A different place from my portfolio is shown each day. Last refreshed 2 Jan 2027, 13:11 IST.</sub>
